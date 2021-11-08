@@ -1,1 +1,13 @@
-Welcome to the week13-project wiki!
+This project is based on Medium
+
+(insert project name here) is a forum website where users can share their tech stories related to computer science!
+
+## [Feature List]()
+
+## [User Stories and Acceptance Criteria](https://github.com/kvh8899/week13-project/wiki/User-Stories)
+
+## [Database Schema](https://github.com/kvh8899/week13-project/wiki/Database-Schema)
+
+## [API Documentation](https://github.com/kvh8899/week13-project/wiki/API-Documentation)
+
+## [Frontend Routes](https://github.com/kvh8899/week13-project/wiki/Frontend-Routes)
