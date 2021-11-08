@@ -2,16 +2,15 @@ This project is based on Medium
 
 (insert project name here) is a forum website where users can share their tech stories related to computer science!
 
-## Feature List
+## [Feature List]()
 
-## User Stories and Acceptance Criteria
+## [User Stories and Acceptance Criteria](https://github.com/kvh8899/week13-project/wiki/User-Stories)
 
-## Database Schema
+## [Database Schema](https://github.com/kvh8899/week13-project/wiki/Database-Schema)
 
-## API Documentation
+## [API Documentation](https://github.com/kvh8899/week13-project/wiki/API-Documentation)
 
-
-## Frontend Routes
+## [Frontend Routes](https://github.com/kvh8899/week13-project/wiki/Frontend-Routes)
 
 
 
