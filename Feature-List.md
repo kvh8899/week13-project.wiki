@@ -3,7 +3,7 @@
  - authentication
  - demo log in
  - users will not be able to comment/follow/like without logging in
- - logged out users will be redirected to the front page displaying stories
+ - when successfully logging out users will be redirected to the front page
 
 ## Comments
  - logged in users can comment on stories
