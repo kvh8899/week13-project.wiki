@@ -11,10 +11,8 @@
  - anyone will be able to view comments on stories
 
 ## Stories
-  - Accept Images
+  - Accept Header Image Link
   - Accept text
-  - users can create links on the story
-  - ability to format the article
 
 ## Likes
  - logged in users can like stories
@@ -41,3 +39,4 @@
  - infinite scroll
  - Topics/categories
  - Bookmarks
+ - markdown
