@@ -5,6 +5,8 @@
  - users will not be able to comment/follow/like without logging in
  - when successfully logging out users will be redirected to the front page
 
+## Hosting on Heroku
+
 ## Comments
  - logged in users can comment on stories
  - logged in users can edit and delete comments
