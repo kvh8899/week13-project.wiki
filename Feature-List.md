@@ -18,7 +18,7 @@
  - logged in users can like stories
  - logged in users can like comments
  - all users can see likes and comments
- - users can remove their like from a comment or post
+ - logged in users can remove their like from a comment or post
 
 ## Follows
  - logged in users can follow other users
