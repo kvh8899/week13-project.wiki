@@ -25,7 +25,8 @@
 ## Follows
  - logged in users can follow other users
  - logged in users can unfollow other users
- 
+## Feed
+ - Users can see a feed of stories on the home page of people they follow
 ## Production README
  - Brief explanation of what the app is and does.
  - How to start development environment
