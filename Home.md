@@ -2,7 +2,7 @@ This project is based on Medium
 
 CodeX is a forum website where users can share their tech stories related to computer science!
 
-## [Feature List]()
+## [Feature List](https://github.com/kvh8899/week13-project/wiki/Feature-List)
 
 ## [User Stories and Acceptance Criteria](https://github.com/kvh8899/week13-project/wiki/User-Stories)
 
