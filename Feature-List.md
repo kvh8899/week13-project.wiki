@@ -39,7 +39,6 @@
 
 ## bonus features
  - oAuth
- - infinite scroll
  - Topics/categories
  - Bookmarks
  - markdown
