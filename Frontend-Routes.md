@@ -23,13 +23,13 @@ view a story
 GET /story/:id
 
 edit a story
-POST /story/:id
+PUT /story/:id
 
 create a new story
 POST /story/new
 
 delete a story
-POST /story/delete
+DELETE /story/delete
 
 ## comments
 get comments
@@ -39,10 +39,10 @@ create a comment
 POST /comments/new
 
 edit a comment
-POST /comments/:id/edit
+PUT /comments/:id
 
 delete a comment
-POST /comments/:id/delete
+DELETE /comments/:id
 
 
 
