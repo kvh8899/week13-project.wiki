@@ -4,29 +4,32 @@
 
 ## home
 
-submit form for login page
-POST /users
+submit form for login page (login a user)
+POST /users/login
 
 submit form for new account page
-POST /login/newUser
+POST /users/register
 
 ## story
+get all stories
+GET /stories
 
-view a story
-GET /story/:id
+get a specific story
+GET /stories/:id
 
 edit a story
-PUT /story/:id
+PUT /stories/:id
 
 create a new story
-POST /story/new
+POST /stories/new
 
 delete a story
-DELETE /story/delete
+DELETE /stories/:id
 
 ## comments
-get comments
+get all comments
 GET /comments
+
 
 create a comment
 POST /comments/new
@@ -37,17 +40,33 @@ PUT /comments/:id
 delete a comment
 DELETE /comments/:id
 
-##FRONTEND
+## follows
+ get followers of a user
+GET /users/:id/followers
 
-access home page
-GET /
+add a follower to a user
+POST /users/:id/followers
 
-access login page
-GET /login
+delete a follower
+DELETE /follows/:id
 
-create new account page
-GET /login/newUser
+## Likes (stories)
 
-view story page
+get all likes of a story
+GET story/:id/likes
 
-GET /user/:id/story/:id
+add a like to a story
+POST story/:id/likes
+
+Dislike a story
+DELETE /likes/:id
+
+## Likes (comments)
+get all likes of a comment
+GET comment/:id/likes
+
+add a like to a comment
+POST comment/:id/likes
+
+dislike a comment
+DELETE /likes/:id
