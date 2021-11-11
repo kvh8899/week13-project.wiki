@@ -1,6 +1,11 @@
 # User-facing routes
+
+## home
+
 access home page
 GET /
+
+##story
 
 view a story
 GET /story/:id
@@ -14,8 +19,7 @@ POST /story/new
 delete a story
 POST /story/delete
 
-
-
+## comments
 get comments
 GET /comments
 
