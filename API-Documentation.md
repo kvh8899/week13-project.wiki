@@ -4,17 +4,8 @@
 
 ## home
 
-access home page
-GET /
-
-access login page
-GET /login
-
 submit form for login page
-POST /login
-
-create new account page
-GET /login/newUser
+POST /users
 
 submit form for new account page
 POST /login/newUser
@@ -46,4 +37,17 @@ PUT /comments/:id
 delete a comment
 DELETE /comments/:id
 
+##FRONTEND
 
+access home page
+GET /
+
+access login page
+GET /login
+
+create new account page
+GET /login/newUser
+
+view story page
+
+GET /user/:id/story/:id
