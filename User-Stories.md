@@ -25,9 +25,11 @@ As a registered user, I want to be able to login to the website with my usernam
 As a regular user, I want to be able to easily access my navigation tools so that I can seamlessly utilize the site's features and be an active participant.
 
 ### _**Acceptance Criteria**_
-* When I click "write", then i will be redirected to a text area where I can post my own articles so that I can share information with the world.
-* While logged in, if I click on an article, then I will be redirected to it's page where I can view the likes, comments, follows, and author of that article.
-* When viewing a certain article, I can comment, like, or follow by simply clicking on the corresponding button.
+* While on the homepage or my profile, when I click "write", then i will be redirected to a text area where I can post my own articles so that I can share information with the world.
+
+* While logged in on the homepage, I can view a list of articles so that when I click on one, it will redirect me to its viewing page where I can interact with it via likes, follows, and comments.
+
+* When viewing a certain article, I can comment, like, or follow by simply clicking on the corresponding buttons and that interaction would render without having to refresh the page.
 
 
 
