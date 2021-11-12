@@ -6,7 +6,7 @@ Add a follower to a user:
 Unfollow a user:
 `DELETE /api/follows/:id`
 
-## Likes (stories)
+## Likes
 Adding a like to a story:
 `POST /api/stories/:id/likes`
 
