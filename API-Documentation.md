@@ -14,5 +14,9 @@ Adding a like to a comment:
 `POST /api/comments/:id/likes`
 
 Unlike a story or comment:
-`DELETE /api/likes/:id`
+`DELETE /api/comments/likes/:id`
+`DELETE /api/stories/likes/:id`
+
+
+
 
