@@ -1,16 +1,16 @@
-## Login page
-- GET /log-in
+get Login page 
+GET /log-in
 
-## signup page
-- GET /sign-up
+signup page
+GET /sign-up
 
-## home page
-- GET /home
+home page
+GET /home
 
-## get a stories page
-- GET /stories/:id
+get a stories page
+GET /stories/:id
 
 # extra routes for bonus
 
-## get a users profile page
-- GET users/:id/profile
+get a users profile page
+GET users/:id/profile
