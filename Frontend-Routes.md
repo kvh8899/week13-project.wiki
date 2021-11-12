@@ -69,4 +69,4 @@ This page displays a form to edit a story.
 
 This page displays details about a user, as well as all stories they have posted.
 
-`GET /users/:id`
+- `GET /users/:id`
