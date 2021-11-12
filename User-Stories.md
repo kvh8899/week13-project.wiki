@@ -26,8 +26,8 @@ As a regular user, I want to be able to easily access my navigation tools so tha
 
 ### _**Acceptance Criteria**_
 * When I click "write", then i will be redirected to a text area where I can post my own articles so that I can share information with the world.
-* While logged in, if I click on an article, then I will be able to view it as well as have options of commenting, liking, or following so that I can keep a tab on my interests.
-When viewing a certain article, I can comment, like, or follow by simply clicking on the corresponding button.
+* While logged in, if I click on an article, then I will be redirected to it's page where I can view the likes, comments, follows, and author of that article.
+* When viewing a certain article, I can comment, like, or follow by simply clicking on the corresponding button.
 
 
 
