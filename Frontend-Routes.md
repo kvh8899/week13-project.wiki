@@ -1,16 +1,68 @@
-get Login page 
-GET /log-in
+## Home Page
 
-signup page
-GET /sign-up
+This page displays the 10 most recent stories, as well as a navigation bar with login/signup or logout buttons. When the user is not logged in, a call to action is displayed.
 
-home page
-GET /home
+- `GET /`
 
-get a stories page
-GET /stories/:id
+## Login Page
 
-# extra routes for bonus
+This page displays a log in form
+
+- `GET /login`
+- `POST /login`
+
+## Sign Up Page
+
+This page displays a signup form.
+
+- `GET /signup`
+- `POST /signup`
+
+## Stories
+
+### Stories Page
+
+This page displays all stories. *Note: As a bonus, consider adding pagination*
+
+- `GET /stories`
+
+### Stories Page
+
+This page displays a story, the number of likes, as well as any comments.
+
+- `GET /stories/:storyId`
+
+The author of the story can edit or delete the story from this page.
+
+- `GET /stories/:storyId/edit`
+- `POST /stories/:storyId/delete`
+
+Logged in users can comment on the story from this page.
+
+- `POST /stories/:storyId/comment`
+
+Logged in users can like the story or comments from this page.
+
+- `POST /api/stories/:storyId/likes`
+- `DELETE /api/stories/likes/:likeId`
+
+### Create Story Page
+
+This page displays a form to create a story.
+
+- `GET /stories/new`
+- `POST /stories/new`
+
+### Edit Story Page
+
+This page displays a form to edit a story.
+
+- `GET /stories/:storyId/edit`
+- `POST /stories/:storyId/edit`
+
+***
+
+## Bonus Routes
 
 get a users profile page
 GET users/:id/profile
