@@ -1,12 +1,14 @@
 ## Home Page
 
-This page displays the 10 most recent stories, as well as a navigation bar with login/signup or logout buttons. When the user is not logged in, a call to action is displayed.
+This page displays all stories, as well as a navigation bar with login/signup or logout buttons. When the user is not logged in, a call to action is displayed.
+
+*Note: As a bonus, consider adding pagination or infinite scrolling*
 
 - `GET /`
 
 ## Login Page
 
-This page displays a log in form
+This page displays a login form
 
 - `GET /login`
 - `POST /login`
@@ -19,12 +21,6 @@ This page displays a signup form.
 - `POST /signup`
 
 ## Stories
-
-### Stories Page
-
-This page displays all stories. *Note: As a bonus, consider adding pagination*
-
-- `GET /stories`
 
 ### Story Page
 
