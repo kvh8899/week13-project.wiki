@@ -15,6 +15,7 @@ Adding a like to a comment:
 
 Unlike comment:
 `DELETE /api/comments/likes/:id`
+
 Unlike story:
 `DELETE /api/stories/likes/:id`
 
