@@ -10,12 +10,9 @@ Unfollow a user:
 Adding a like to a story:
 `POST /api/stories/:id/likes`
 
-Unlike a story:
-`DELETE /api/likes/:id`
-
-## Likes (comments)
 Adding a like to a comment:
 `POST /api/comments/:id/likes`
 
-Unlike a comment:
+Unlike a story or comment:
 `DELETE /api/likes/:id`
+
