@@ -26,7 +26,7 @@ This page displays all stories. *Note: As a bonus, consider adding pagination*
 
 - `GET /stories`
 
-### Stories Page
+### Story Page
 
 This page displays a story, the number of likes, as well as any comments.
 
@@ -43,6 +43,7 @@ Logged in users can comment on the story from this page.
 
 Logged in users can like the story or comments from this page.
 
+- `POST /api/comments/:commentId/likes`
 - `POST /api/stories/:storyId/likes`
 - `DELETE /api/stories/likes/:likeId`
 
@@ -64,5 +65,8 @@ This page displays a form to edit a story.
 
 ## Bonus Routes
 
-get a users profile page
-GET users/:id/profile
+### User Profile Page
+
+This page displays details about a user, as well as all stories they have posted.
+
+`GET /users/:id`
