@@ -10,7 +10,7 @@ As new user, I want to sign up by creating a username and password, so that I ca
 
 
 ## **User Story: Login/Logout**
-As a registered user, I want to be able to login to the website with my username and password via a form, so that the system can authenticate me to securely access my account.
+As a registered user, I want to be able to login to the website with my username and password via a form, so that the system can authenticate me to access my account.
 
 ### _**Acceptance Criteria**_
  1) Given that I'm a registered user and logged-out, if I click the log in button, then I will be redirected to a form with a username and password field to fill out and a "submit" button to click in order to access my account.
