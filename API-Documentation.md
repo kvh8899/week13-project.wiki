@@ -8,7 +8,7 @@ Log in the user
 Creating a new user
 `POST /users/register`
 
-## story
+## Story
 get all stories
 `GET /stories`
 
@@ -24,7 +24,7 @@ edit a story
 delete a story
 `DELETE /stories/:id`
 
-## comments
+## Comments
 get all comments
 `GET /comments`
 
@@ -37,7 +37,7 @@ edit a comment
 delete a comment
 `DELETE /comments/:id`
 
-## follows
+## Follows
  get followers of a user
 `GET /users/:id/followers`
 
