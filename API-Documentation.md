@@ -1,69 +1,21 @@
 # API Routes
-
-## Users
-
-Log in the user
-`POST /users/login`
-
-Creating a new user
-`POST /users/register`
-
-## Story
-get all stories
-`GET /stories`
-
-get a specific story
-`GET /stories/:id`
-
-create a new story
-`POST /stories`
-
-edit a story
-`PUT /stories/:id`
-
-delete a story
-`DELETE /stories/:id`
-
-## Comments
-get all comments
-`GET /comments`
-
-create a comment
-`POST /comments/new`
-
-edit a comment
-`PUT /comments/:id`
-
-delete a comment
-`DELETE /comments/:id`
-
 ## Follows
- get followers of a user
-`GET /users/:id/followers`
+Add a follower to a user:
+`POST /api/users/:id/followers`
 
-add a follower to a user
-`POST /users/:id/followers`
-
-delete a follower
-`DELETE /follows/:id`
+Unfollow a user:
+`DELETE /api/follows/:id`
 
 ## Likes (stories)
+Adding a like to a story:
+`POST /api/stories/:id/likes`
 
-get all likes of a story
-`GET stories/:id/likes`
-
-add a like to a story
-`POST stories/:id/likes`
-
-Dislike a story
-`DELETE /likes/:id`
+Unlike a story:
+`DELETE /api/likes/:id`
 
 ## Likes (comments)
-get all likes of a comment
-`GET comments/:id/likes`
+Adding a like to a comment:
+`POST /api/comments/:id/likes`
 
-add a like to a comment
-`POST comments/:id/likes`
-
-dislike a comment
-`DELETE /likes/:id`
+Unlike a comment:
+`DELETE /api/likes/:id`
