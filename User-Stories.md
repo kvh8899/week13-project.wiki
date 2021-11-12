@@ -1,24 +1,21 @@
 # User Stories
 
  ## **User Story: Sign up**
-As a User, I want to create an account, so I can use the website.
+As new user, I want to sign up by creating a username and password, so that I can use the website.
 
 ### _**Acceptance Criteria**_
-* Button appears on the main page (only when not already logged in).
-* When clicking the button, user is redirected to a sign up form.
-* An account is created after filling out the form and clicking the button.
-* Displays message indicating account is created.
-* User is redirected to the proper page indicating that the user is now logged in.
+ Given that Im not a logged in user, when I click the "sign up" button on the main page, then I will be redirected to a form with a username/password field and a "submit" button to create an account. When I fill out the form and click the "submit" button, I should then be redirected to the proper page and see a display message indicating that I'm successfully logged in.
+
 
 
 
 ## **User Story: Login/Logout**
-As an unauthorized user, I want to be able to login to the website via a form, so that I can access my account and data securely.
+As a registered user, I want to be able to login to the website with my username and password via a form, so that the system can authenticate me to securely access my account.
 
 ### _**Acceptance Criteria**_
-* A button to click to log in/out
-* If log in is valid, user is redirected to proper page
-* If log in is not valid, display invalid log in message
+ 1) Given that I'm a registered user and logged-out, if I click the log in button, then I will be redirected to a form with a username and password field to fill out and a "submit" button to click in order to access my account.
+2)  Given that I'm a registered user and logged out, when I enter either an incorrect username or password and click log in, then the log in fails with an error message indicating that username or password is invalid.
+
 
 ## **User Story: Regular User**
 As a regular user, I want to be able to create my stories, comment on stories, follow/like stories/authors.
