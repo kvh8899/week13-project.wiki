@@ -37,6 +37,10 @@ Logged in users can comment on the story from this page.
 
 - `POST /stories/:storyId/comment`
 
+Logged in users can delete their own comments on a story from this page.
+
+- `POST /comments/:storyId/delete`
+
 Logged in users can like the story or comments from this page.
 
 - `POST /api/comments/:commentId/likes`
