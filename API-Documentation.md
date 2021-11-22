@@ -1,4 +1,10 @@
 # API Routes
+
+## Comments
+
+Delete a comment:
+`DELETE /api/comments/:id`
+
 ## Follows
 Add a follower to a user:
 `POST /api/users/:id/followers`
