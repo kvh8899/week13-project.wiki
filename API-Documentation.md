@@ -19,6 +19,14 @@ Unlike comment:
 Unlike story:
 `DELETE /api/stories/likes/:id`
 
+## Stories
 
+Retrieve stories:
+`GET /api/stories`
 
+- Accepts an offset query parameter
 
+Retrieve stories from people the logged in user follows:
+`GET /api/stories/following`
+
+- Accepts an offset query parameter
